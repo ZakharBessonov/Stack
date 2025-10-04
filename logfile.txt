@@ -1,0 +1,39 @@
+
+StackDump from main at main.cpp:39
+stack [0x16eeb2cc8]
+{
+   capacity = 2 
+   size = 0 
+   data[0x122e05e50] 
+   {
+       [0] = 0
+       [1] = 0
+   }
+}
+No errors found
+
+StackDump from main at main.cpp:43
+stack [0x16eeb2cc8]
+{
+   capacity = 6 
+   size = 3 
+   data[0x122e05e50] 
+   {
+      *[0] = 4
+      *[1] = 5
+      *[2] = 6
+       [3] = 0
+       [4] = 0
+       [5] = 0
+   }
+}
+No errors found
+
+StackDump from main at main.cpp:47
+stack [0x16eeb2cc8]
+The protection was triggered. The stack is damaged.
+Fri Oct  3 23:28:18 2025 StackPop stackfunctions.cpp:236 A stack containing errors was passed. Action cancelled.
+
+StackDump from StackPop at stackfunctions.cpp:237
+stack [0x16eeb2cc8]
+The protection was triggered. The stack is damaged.
